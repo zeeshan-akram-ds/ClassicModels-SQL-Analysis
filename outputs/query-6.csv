@@ -1,0 +1,15 @@
+productLine,productCode,productName,revenue,product_rank
+"Classic Cars",S18_3232,"1992 Ferrari 360 Spider red",276839.98,1
+"Classic Cars",S12_1108,"2001 Ferrari Enzo",190755.86,2
+Motorcycles,S10_4698,"2003 Harley-Davidson Eagle Drag Bike",170686.00,1
+Motorcycles,S12_2823,"2002 Suzuki XREO",135767.03,2
+Planes,S18_1662,"1980s Black Hawk Helicopter",144959.91,1
+Planes,S700_2834,"ATA: B757-300",102786.38,2
+Ships,S24_2011,"18th century schooner",112427.12,1
+Ships,S700_3505,"The Titanic",84992.25,2
+Trains,S18_3259,"Collectable Wooden Train",82617.12,1
+Trains,S32_3207,"1950's Chicago Surface Lines Streetcar",53791.99,2
+"Trucks and Buses",S12_1666,"1958 Setra Bus",119085.25,1
+"Trucks and Buses",S24_2300,"1962 Volkswagen Microbus",118774.33,2
+"Vintage Cars",S18_1749,"1917 Grand Touring Sedan",140535.60,1
+"Vintage Cars",S18_2795,"1928 Mercedes-Benz SSK",132275.98,2
